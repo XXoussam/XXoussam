@@ -1,6 +1,6 @@
 # Oussama Saoudi
 
-**AI engineer with a software engineering background.** I cover the full path of an AI product: I design and train deep learning models, I build agents and applications on top of LLMs, and I write the software that puts them in production.
+**AI engineer with a software engineering background.** I cover the full path of an AI product: I design and train deep learning models, I adapt LLMs to specific fields and run them locally, I build agents and applications on top of LLMs, and I write the software that puts them in production.
 
 - **Now:** AI engineer intern at ALTEN Lab Toulouse, working on speech and NLP (until March 2027)
 - **Next:** looking for a **permanent AI engineer position from March 2027**
@@ -13,7 +13,9 @@
 - **Neural networks from scratch:** I design CNN architectures layer by layer, then train, regularise and evaluate them.
 - **Architectures with several branches:** I combine different views of the data in one model, for example image and frequency features.
 - **Multimodal learning:** audio and text encoders joined with cross-attention, in PyTorch.
-- **Transfer learning and fine-tuning:** ResNet, VGG and EfficientNet for images, LoRA on Mistral and LLaMA for text, then quantisation to run them locally.
+- **Transfer learning:** ResNet, VGG and EfficientNet adapted to new image tasks.
+- **LLMs adapted to a specific field:** LoRA fine-tuning and instruction tuning of Mistral and LLaMA on domain data, so the model learns the vocabulary, tone and tasks of a business.
+- **Local LLMs and quantisation:** models compressed to GGUF (4-bit and 5-bit) and run with Ollama, so data stays in-house. I compare the base, fine-tuned and quantised versions to check that quality holds.
 
 ### 2. Build with models
 
@@ -31,9 +33,10 @@
 | Area | Tools |
 |---|---|
 | Languages | Python, Java, SQL, JavaScript, TypeScript (basics) |
-| Deep learning | PyTorch, TensorFlow, Keras, Hugging Face, CNNs, RNN/LSTM, Transformers, LoRA |
+| Deep learning | PyTorch, TensorFlow, Keras, Hugging Face, CNNs, RNN/LSTM, Transformers |
 | Machine learning | Scikit-learn, XGBoost, LightGBM, SHAP |
-| LLM and agents | OpenAI, Claude, Gemini, Mistral, Ollama, LangChain, LangGraph, CrewAI, MCP, FAISS |
+| Local LLMs | Ollama, GGUF quantisation, LoRA/PEFT, Mistral, LLaMA, Qwen |
+| LLM and agents | OpenAI, Claude, Gemini, Mistral, LangChain, LangGraph, CrewAI, MCP, FAISS |
 | Speech | Deepgram, ElevenLabs, LiveKit, WavLM, HuBERT |
 | Backend and deployment | FastAPI, Spring Boot, PostgreSQL, MongoDB, Docker, AWS |
 
