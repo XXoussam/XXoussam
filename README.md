@@ -43,7 +43,7 @@
 ## Background
 
 - Freelance AI engineer since 2023: voice agents, LLM automations and backends for startups and small companies
-- EURECOM, Sophia Antipolis: exchange year in AI and intelligent systems, 2025–2026
+- EURECOM, Sophia Antipolis, France: exchange year in AI and intelligent systems, 2025–2026
 - ESPRIT, Tunis: engineering degree in computer science (data science), 2023–2025
 - Oracle Certified Associate, Java SE
 - Languages: English (C1), French (B2), Arabic (native)
